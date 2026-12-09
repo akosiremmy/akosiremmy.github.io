@@ -3,7 +3,7 @@
    Plain CSS, mobile-first, self-hosted Roboto fonts, one accent colour.
    ========================================================================== */
 
-/* ---------- Fonts: self-hosted Roboto family, latin subset ---------- */
+/* ---------- Fonts: self-hosted Roboto, latin subset ---------- */
 
 @font-face {
   font-family: "Roboto";
@@ -13,28 +13,14 @@
   src: url("../fonts/roboto-latin.woff2") format("woff2");
 }
 
-@font-face {
-  font-family: "Roboto Serif";
-  font-style: normal;
-  font-weight: 400 600;
-  font-display: swap;
-  src: url("../fonts/roboto-serif-latin.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Roboto Mono";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("../fonts/roboto-mono-latin.woff2") format("woff2");
-}
+button, input, select, textarea { font-family: inherit; }
 
 /* ---------- Tokens ---------- */
 
 :root {
   color-scheme: light;
 
-  --bg: #fbfaf7;
+  --bg: #ffffff;
   --surface: #f1efe9;
   --rule: #dedbd2;
   --text: #1a1a17;
@@ -42,9 +28,9 @@
   --accent: #0f6b5c;
   --on-accent: #ffffff;
 
-  --serif: "Roboto Serif", Georgia, "Times New Roman", serif;
+  --serif: "Roboto", system-ui, sans-serif;
   --sans: "Roboto", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  --mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --mono: "Roboto", system-ui, sans-serif;
 
   --wrap: 68rem;
   --measure: 40rem;
@@ -54,7 +40,7 @@
 /* Dark palette: only when the visitor picks it with the toggle. Light is the default. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #121311;
+  --bg: #000000;
   --surface: #1b1c19;
   --rule: #2e302b;
   --text: #ecebe6;

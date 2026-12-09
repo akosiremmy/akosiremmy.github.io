@@ -4,7 +4,7 @@
 
   var root = document.documentElement;
   var toggle = document.querySelector('[data-theme-toggle]');
-  var COLORS = { light: '#fbfaf7', dark: '#121311' };
+  var COLORS = { light: '#ffffff', dark: '#000000' };
 
   function activeTheme() {
     // Light is the default; dark applies only after the visitor picks it.

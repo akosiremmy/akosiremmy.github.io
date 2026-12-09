@@ -10,7 +10,7 @@ A static site: plain HTML, CSS and a small amount of vanilla JavaScript. There i
 
 - Responsive, mobile-first layout
 - Light theme by default, with a dark theme toggle that remembers the visitor's choice
-- Self-hosted Roboto, Roboto Serif and Roboto Mono (latin subset, `font-display: swap`)
+- Self-hosted Roboto (latin subset, `font-display: swap`)
 - Semantic HTML, keyboard navigable, visible focus states, respects `prefers-reduced-motion`
 - SEO basics: meta descriptions, Open Graph tags, `sitemap.xml`, `robots.txt`
 
