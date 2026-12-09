@@ -1,4 +1,4 @@
-# akosiremmy.github.io
+# Remuelito Remulta, A Portfolio Site
 
 Personal portfolio of Remuelito M. Remulta, a backend-leaning software engineer working on payments, billing, loyalty and trading systems.
 
@@ -53,7 +53,7 @@ Then open http://localhost:8000.
 
 ## Deploy
 
-The site is hosted on GitHub Pages from the `main` branch root. Pushing to `main` publishes it:
+The site is hosted on GitHub Pages from the `master` branch root. Pushing to `master` publishes it:
 
 ```bash
 git add .
