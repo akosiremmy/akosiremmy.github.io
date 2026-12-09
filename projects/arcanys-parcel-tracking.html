@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arcanys: serverless parcel-tracking services on AWS · Remuelito Remulta</title>
+  <meta name="description" content="Case study: serverless microservices in TypeScript and NestJS on AWS for a Nordic postal and logistics operator, covering parcel registration, tracking and warehouse workflows.">
+  <meta name="author" content="Remuelito M. Remulta">
+  <link rel="canonical" href="https://akosiremmy.github.io/projects/arcanys-parcel-tracking.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Remuelito M. Remulta">
+  <meta property="og:title" content="Arcanys: serverless parcel-tracking services on AWS">
+  <meta property="og:description" content="Event-driven microservices in TypeScript and NestJS on AWS for a Nordic postal and logistics operator.">
+  <meta property="og:url" content="https://akosiremmy.github.io/projects/arcanys-parcel-tracking.html">
+  <meta property="og:image" content="https://akosiremmy.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Remuelito M. Remulta, software engineer. Payments, billing, loyalty and trading systems.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <link rel="preload" href="../fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/roboto-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Remuelito Remulta</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html#work">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
+        </svg>
+        <span class="visually-hidden">Dark theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="case-head">
+        <div class="wrap">
+          <a class="back-link" href="../index.html#work">← Selected work</a>
+          <p class="eyebrow">Case study · Arcanys</p>
+          <h1>Serverless parcel-tracking services for a Nordic postal operator</h1>
+          <p class="lede">Event-driven microservices on AWS that keep parcel state consistent from registration to the warehouse.</p>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Web Developer, backend</dd>
+            </div>
+            <div>
+              <dt>Period</dt>
+              <dd>May 2022 to Sep 2023</dd>
+            </div>
+            <div>
+              <dt>Setup</dt>
+              <dd>Full-time, remote</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>Swedish and Philippine developers</dd>
+            </div>
+          </dl>
+        </div>
+      </header>
+
+      <section class="section case-section" aria-labelledby="context">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="context">Context</h2></div>
+          <div class="prose">
+            <p>A Nordic postal and logistics operator runs a retail network of service points where parcels are handed in and collected. Arcanys built backend services for that network, delivered through a Swedish consultancy partner.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="role">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="role">My role</h2></div>
+          <div class="prose">
+            <p>I was a backend developer in a distributed team of Swedish and Philippine developers, working across a 4-hour timezone gap. I developed the microservices and the event-driven flows between them.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="problem">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="problem">The problem</h2></div>
+          <div class="prose">
+            <p>A parcel passes through several hands: it is registered, tracked, handled at a service point and processed in a warehouse. Each step changes the parcel's state, and that state has to stay consistent across service points, warehouses and downstream systems.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="built">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="built">What I built</h2></div>
+          <div class="prose">
+            <h3>Serverless microservices</h3>
+            <p>I developed microservices in TypeScript and NestJS on AWS covering four areas: parcel registration, tracking, service point operations and warehouse workflows.</p>
+
+            <h3>Event-driven parcel state</h3>
+            <p>I built event-driven flows that keep parcel state consistent across service points, warehouses and downstream systems.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="tech">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="tech">Tech</h2></div>
+          <div class="prose">
+            <p>TypeScript and NestJS, running serverless on AWS: Lambda, API Gateway, DynamoDB, SNS/SQS and Kinesis.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>TypeScript</li>
+              <li>NestJS</li>
+              <li>AWS Lambda</li>
+              <li>API Gateway</li>
+              <li>DynamoDB</li>
+              <li>SNS / SQS</li>
+              <li>Kinesis</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="outcome">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="outcome">Outcome</h2></div>
+          <div class="prose">
+            <ul>
+              <li>Backend services covering parcel registration, tracking, service point operations and warehouse workflows for the operator's retail network.</li>
+              <li>Parcel state kept consistent across service points, warehouses and downstream systems through event-driven flows.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <nav class="pager wrap" aria-label="More case studies">
+        <a class="prev" href="simplyswim.html">
+          <span class="meta">← Previous</span>
+          <span class="title">SimplySwim</span>
+        </a>
+        <a class="next" href="wallet-inc.html">
+          <span class="meta">Next →</span>
+          <span class="title">Wallet.Inc</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Remuelito M. Remulta</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

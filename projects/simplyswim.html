@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SimplySwim: rebuilding a swim-school platform on its live database · Remuelito Remulta</title>
+  <meta name="description" content="Case study: rebuilding a legacy PHP swim school platform in React, Node and Express on the live MySQL database, with Braintree and Payrix recurring billing.">
+  <meta name="author" content="Remuelito M. Remulta">
+  <link rel="canonical" href="https://akosiremmy.github.io/projects/simplyswim.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Remuelito M. Remulta">
+  <meta property="og:title" content="SimplySwim: rebuilding a swim-school platform on its live database">
+  <meta property="og:description" content="A legacy PHP platform rebuilt in React, Node and Express on the live MySQL database, with Braintree and Payrix recurring billing.">
+  <meta property="og:url" content="https://akosiremmy.github.io/projects/simplyswim.html">
+  <meta property="og:image" content="https://akosiremmy.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Remuelito M. Remulta, software engineer. Payments, billing, loyalty and trading systems.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <link rel="preload" href="../fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/roboto-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Remuelito Remulta</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html#work">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
+        </svg>
+        <span class="visually-hidden">Dark theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="case-head">
+        <div class="wrap">
+          <a class="back-link" href="../index.html#work">← Selected work</a>
+          <p class="eyebrow">Case study · SimplySwim</p>
+          <h1>Rebuilding a swim-school platform on its live database</h1>
+          <p class="lede">A legacy PHP platform moved to React, Node and Express, with recurring billing across two payment gateways.</p>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Full Stack Web Developer, sole developer</dd>
+            </div>
+            <div>
+              <dt>Period</dt>
+              <dd>Apr 2021 to Jan 2024</dd>
+            </div>
+            <div>
+              <dt>Setup</dt>
+              <dd>Contract, remote</dd>
+            </div>
+            <div>
+              <dt>Worked with</dt>
+              <dd>Founder/CTO</dd>
+            </div>
+          </dl>
+        </div>
+      </header>
+
+      <section class="section case-section" aria-labelledby="context">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="context">Context</h2></div>
+          <div class="prose">
+            <p>SimplySwim is a swim school management platform used by swim centres across Australia. It covers the day-to-day running of a school: class scheduling, attendance, invoicing, point of sale, reporting and a portal for parents.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="role">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="role">My role</h2></div>
+          <div class="prose">
+            <p>I was the sole developer on the rebuild, working directly with the Founder/CTO. I handled the front end, the back end, the payment integrations and the AWS deployment.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="problem">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="problem">The problem</h2></div>
+          <div class="prose">
+            <p>The platform was written in legacy PHP and needed to be rebuilt on a modern stack. Two constraints shaped the work:</p>
+            <ul>
+              <li><strong>The database stayed.</strong> The rebuild kept the existing production MySQL database, so the new version had to run against live data.</li>
+              <li><strong>Two payment gateways at once.</strong> Braintree was already in place and Payrix was being added, with schools running on both at the same time.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="built">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="built">What I built</h2></div>
+          <div class="prose">
+            <h3>The platform, module by module</h3>
+            <p>I rebuilt the platform in React, Node and Express and ported every module: class scheduling, attendance, invoicing, point of sale, reporting and the parent portal. The new version ran on the same production MySQL database as the old one.</p>
+
+            <h3>Payments across two gateways</h3>
+            <p>I carried over the Braintree integration and added Payrix, so that some schools could run on one gateway and some on the other.</p>
+
+            <h3>Recurring billing, end to end</h3>
+            <p>I owned recurring billing from start to finish: merchant onboarding, direct debit, failed payment retries, refunds and reconciliation.</p>
+
+            <h3>Deployment</h3>
+            <p>I deployed and managed the platform on AWS Elastic Beanstalk, with RDS, S3 and Route 53.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="tech">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="tech">Tech</h2></div>
+          <div class="prose">
+            <p>React on the front end, Node and Express on the back end, and the existing MySQL database. Braintree and Payrix for payments. AWS Elastic Beanstalk, RDS, S3 and Route 53 for hosting.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>React</li>
+              <li>Node / Express</li>
+              <li>MySQL</li>
+              <li>Braintree</li>
+              <li>Payrix</li>
+              <li>Elastic Beanstalk</li>
+              <li>RDS</li>
+              <li>S3</li>
+              <li>Route 53</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="outcome">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="outcome">Outcome</h2></div>
+          <div class="prose">
+            <ul>
+              <li>Every module of the legacy platform was ported to the new stack, running against the live production database.</li>
+              <li>Schools ran recurring billing on Braintree and Payrix side by side.</li>
+              <li>Failed payments were retried and reconciled as part of the billing flow.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <nav class="pager wrap" aria-label="More case studies">
+        <a class="prev" href="fpt-retail-crm.html">
+          <span class="meta">← Previous</span>
+          <span class="title">FPT Software: retail CRM</span>
+        </a>
+        <a class="next" href="arcanys-parcel-tracking.html">
+          <span class="meta">Next →</span>
+          <span class="title">Arcanys: parcel tracking</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Remuelito M. Remulta</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

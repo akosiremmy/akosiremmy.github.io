@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Titan FX: MT4 integration, fixed-time trading and bulk ops tooling · Remuelito Remulta</title>
+  <meta name="description" content="Case study: integrating a new MetaTrader 4 server, a fixed-time trading product and bulk operations tooling at forex broker Titan FX.">
+  <meta name="author" content="Remuelito M. Remulta">
+  <link rel="canonical" href="https://akosiremmy.github.io/projects/titan-fx.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Remuelito M. Remulta">
+  <meta property="og:title" content="Titan FX: MT4 integration, fixed-time trading and bulk ops tooling">
+  <meta property="og:description" content="Integrating a new MetaTrader 4 server, a fixed-time trading product and bulk operations tooling at a forex broker.">
+  <meta property="og:url" content="https://akosiremmy.github.io/projects/titan-fx.html">
+  <meta property="og:image" content="https://akosiremmy.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Remuelito M. Remulta, software engineer. Payments, billing, loyalty and trading systems.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <link rel="preload" href="../fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/roboto-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Remuelito Remulta</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html#work">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
+        </svg>
+        <span class="visually-hidden">Dark theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="case-head">
+        <div class="wrap">
+          <a class="back-link" href="../index.html#work">← Selected work</a>
+          <p class="eyebrow">Case study · Titan FX</p>
+          <h1>A new MT4 server, a fixed-time trading product and bulk tooling for operations</h1>
+          <p class="lede">Trading and payments work across two squads at a forex broker.</p>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Software Engineer</dd>
+            </div>
+            <div>
+              <dt>Period</dt>
+              <dd>Jun 2025 to Jun 2026</dd>
+            </div>
+            <div>
+              <dt>Setup</dt>
+              <dd>Full-time, remote</dd>
+            </div>
+            <div>
+              <dt>Squads</dt>
+              <dd>Payments, Risk Operations</dd>
+            </div>
+          </dl>
+        </div>
+      </header>
+
+      <section class="section case-section" aria-labelledby="context">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="context">Context</h2></div>
+          <div class="prose">
+            <p>Titan FX is a forex broker. I worked there as a backend and full-stack engineer across the Payments and Risk Operations squads, on the internal systems that sit between clients, their trading accounts and the operations team.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="role">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="role">My role</h2></div>
+          <div class="prose">
+            <p>I led the integration of a new MT4 trading server, which meant coordinating with the payments, client cabinet, risk and DevOps squads as well as writing the code. I also built the fixed-time trading integration and the bulk operations tooling described below, along with several smaller pieces of trading and client tooling.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="problem">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="problem">The problem</h2></div>
+          <div class="prose">
+            <p>Three separate pieces of work, each touching money or trading accounts:</p>
+            <ul>
+              <li><strong>A new MT4 server.</strong> The broker was adding a MetaTrader 4 trading server for a country-specific market. Every internal system that deals with trading accounts had to work with it, and those systems belong to different squads.</li>
+              <li><strong>A fixed-time trading product.</strong> The product came from an external provider with its own API. Deposits, withdrawals and trades had to flow between that API and the broker's own account and balance systems.</li>
+              <li><strong>Operations work at volume.</strong> The operations team needed a way to process deposits, withdrawals, refunds and transfers across many client accounts at once.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="built">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="built">What I built</h2></div>
+          <div class="prose">
+            <h3>MT4 server integration</h3>
+            <p>I spearheaded the integration of the new MT4 server across the broker's internal systems, working with the payments, client cabinet, risk and DevOps squads so each system handled the new server.</p>
+
+            <h3>Fixed-time trading integration</h3>
+            <p>I built the deposit, withdrawal and trade placement flows against the provider's API and connected them to the broker's account and balance systems.</p>
+
+            <h3>Bulk operations tooling</h3>
+            <p>I built tooling in the internal dashboard that lets the operations team upload an Excel file to process deposits, withdrawals, refunds and transfers across many client accounts in one go.</p>
+
+            <h3>Other work in the same role</h3>
+            <ul>
+              <li>A client leverage increase programme with automated email and SMS notifications, delivered across multiple squads.</li>
+              <li>Estimated and projected dividend calculations for client positions.</li>
+              <li>Trading configuration tooling: symbol session schedules, market holiday configuration and IB rebate settings.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="tech">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="tech">Tech</h2></div>
+          <div class="prose">
+            <p>PHP and Laravel with Filament for the internal dashboard, plus TypeScript and Node/Express services. Hosted on AWS, using RDS, SNS/SQS, CodePipeline and IAM.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>PHP / Laravel</li>
+              <li>Filament</li>
+              <li>TypeScript</li>
+              <li>Node / Express</li>
+              <li>AWS RDS</li>
+              <li>SNS / SQS</li>
+              <li>CodePipeline</li>
+              <li>IAM</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section case-section" aria-labelledby="outcome">
+        <div class="wrap section-grid">
+          <div class="section-head"><h2 id="outcome">Outcome</h2></div>
+          <div class="prose">
+            <ul>
+              <li>The new MT4 server was integrated across the broker's internal systems for its target market.</li>
+              <li>The fixed-time trading product is connected to the broker's account and balance systems for deposits, withdrawals and trade placement.</li>
+              <li>The operations team can process deposits, withdrawals, refunds and transfers for many accounts from a single Excel upload.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <nav class="pager wrap" aria-label="More case studies">
+        <a class="prev" href="wallet-inc.html">
+          <span class="meta">← Previous</span>
+          <span class="title">Wallet.Inc</span>
+        </a>
+        <a class="next" href="fpt-retail-crm.html">
+          <span class="meta">Next →</span>
+          <span class="title">FPT Software: retail CRM</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Remuelito M. Remulta</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
